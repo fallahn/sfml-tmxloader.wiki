@@ -14,6 +14,8 @@ Although the map loader comes with a CMake file currently the source of the map 
 
 The above images shows the Isometric sample included with the map loader source.
 
+A Working Template Visual Studio Project can be found [here](https://github.com/MossFrog/Tile_Map) for those who want a quick start on an empty project.
+
 #####MinGW
 Building with MinGW on windows is not dissimilar to building on linux. Again you must have zlib built and installed for your version of of your compiler, but then it is possible to use the CMake file in the map loader repository to create make files which build with MinGW. In this case the map loader can be built as either a static or dynamic library, and linked to your project normally.
 
