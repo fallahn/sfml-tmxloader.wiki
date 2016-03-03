@@ -26,7 +26,7 @@ Building with MinGW on windows is not dissimilar to building on linux. Again you
 #####g++ (and, in theory, clang)
 Building on linux is usually pretty straight forward as most distributions have all the required libraries available via their package manager. To begin install SFML, zlib and optionally Box2D, either from the package manager or from source if you prefer the latest versions. Once these are installed clone the map loader repository, navigate to its directory and do something similar to:  
 
-makedir build && cd build  
+mkdir build && cd build  
 cmake .. && make  
 sudo make install  
 
