@@ -1,6 +1,6 @@
 The map loader has been tested to work on both Linux and Windows and, I believe, some people have had success using it on OS X. Building the map loader does, however, vary slightly between platforms.
 
-_NOTE the 'next' branch of the repository has an improved build / cmake system which allows building the map loader correctly as both a shared and static library. If you are starting from scratch then it may be worth using._
+_NOTE the 'next' branch of the repository has an improved build / cmake system which allows building the map loader correctly as both a shared and static library. It also removes the zlib dependency (while still supporting compressed maps) making building on windows a *lot* easier. If you are starting from scratch then it may be worth using._
 
 ###Windows
 #####Visual Studio
